@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.0](https://github.com/jabenninghoff/nasvcs/compare/v1.4.11...v1.5.0) (2026-12-04)
+
+
+### Features
+
+* upgrade alpine to 3.25.0 ([28f92fd](https://github.com/jabenninghoff/nasvcs/commit/28f92fd160f78f1e111d9cb56aa2a5591fdce29c))
+
+
+### Bug Fixes
+
+* add HostKey ssh_host_mldsa44_ed25519_key ([e415771](https://github.com/jabenninghoff/nasvcs/commit/e415771768dc4b3f09ed6903b06305a0d44fed3f))
+
 ## [1.4.11](https://github.com/jabenninghoff/nasvcs/compare/v1.4.10...v1.4.11) (2026-12-03)
 
 
