@@ -1,6 +1,6 @@
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
-# cvs 1.12.13-r3 git 2.54.1-r0 lighttpd 1.4.85-r0 openssh 10.3_p1-r2 runit 2.3.1-r0
+# cvs 1.12.13-r3 git 2.56.1-r0 lighttpd 1.4.85-r0 openssh 10.6_p2-r0 runit 2.3.1-r0
 # major updates are features, other updates are fixes
 RUN apk upgrade --no-cache && \
     apk add --no-cache cvs git lighttpd openssh runit && \
