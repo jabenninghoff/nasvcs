@@ -53,6 +53,8 @@ total 24
 -rw-r--r-- 1 root root  186 Jul 15 18:47 ssh_host_ecdsa_key.pub
 -rw------- 1 root root  419 Jul 15 18:47 ssh_host_ed25519_key
 -rw-r--r-- 1 root root  106 Jul 15 18:47 ssh_host_ed25519_key.pub
+-rw------- 1 root root 3982 Jul 15 18:47 ssh_host_mldsa44_ed25519_key
+-rw-r--r-- 1 root root 1866 Jul 15 18:47 ssh_host_mldsa44_ed25519_key.pub
 -rw------- 1 root root 2610 Jul 15 18:47 ssh_host_rsa_key
 -rw-r--r-- 1 root root  578 Jul 15 18:47 ssh_host_rsa_key.pub
 
