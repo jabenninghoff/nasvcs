@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/jabenninghoff/nasvcs/compare/v1.5.0...v1.5.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* downgrade alpine to 3.24.4 ([3b66ec9](https://github.com/jabenninghoff/nasvcs/commit/3b66ec9fcea00f32efde67693bd956c0ec2f50f2))
+
 ## [1.5.0](https://github.com/jabenninghoff/nasvcs/compare/v1.4.11...v1.5.0) (2026-12-04)
 
 
