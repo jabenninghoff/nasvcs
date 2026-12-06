@@ -5,6 +5,10 @@ updates:
 
   - package-ecosystem: "docker"
     directory: "/"
+    # stay on alpine 3.24 until issue #111 resolved (https://github.com/jabenninghoff/nasvcs/issues/111)
+    ignore:
+      - dependency-name: "alpine"
+        versions: [">= 3.25.0"]
     schedule:
       interval: "cron"
       cronjob: "0 17 * * *"
