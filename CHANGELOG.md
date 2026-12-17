@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.3](https://github.com/jabenninghoff/nasvcs/compare/v1.5.2...v1.5.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* update alpine packages ([8ea6983](https://github.com/jabenninghoff/nasvcs/commit/8ea6983b36db6a4d06bcb94ed60b83fb98ce8150))
+* update alpine packages ([60ecb4d](https://github.com/jabenninghoff/nasvcs/commit/60ecb4d36deafdd1158ba7215d06a518cb23d2d7))
+
 ## [1.5.2](https://github.com/jabenninghoff/nasvcs/compare/v1.5.1...v1.5.2) (2026-12-10)
 
 
